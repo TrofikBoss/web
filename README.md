@@ -1,1 +1,1 @@
-Сайт: http://trofimqk.beget.tech/
+Сайт: http://trofimov1.xsph.ru/
